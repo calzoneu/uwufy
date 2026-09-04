@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "uwufier",
+	"version": "${version}",
+	"name": "Uwufier",
+	"description": "Uwu-fies every chat message you send, before it leaves your client.",
+	"authors": [
+		"calzoneu"
+	],
+	"license": "MIT",
+	"icon": "assets/uwufier/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.calzoneu.uwufier.UwufierMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
