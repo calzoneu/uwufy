@@ -7,8 +7,8 @@ import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
 
-import net.fabricmc.fabric.api.client.command.v2.ClientCommandManager;
 import net.fabricmc.fabric.api.client.command.v2.ClientCommandRegistrationCallback;
+import net.fabricmc.fabric.api.client.command.v2.ClientCommands;
 import net.fabricmc.fabric.api.client.command.v2.FabricClientCommandSource;
 
 import dev.calzoneu.uwufier.config.UwufierConfig;
@@ -22,12 +22,12 @@ public final class UwufierCommand {
 	}
 
 	public static void register() {
-		ClientCommandRegistrationCallback.EVENT.register((dispatcher, registryAccess) ->
-				dispatcher.register(ClientCommandManager.literal(COMMAND_NAME)
+		ClientCommandRegistrationCallback.EVENT.register((dispatcher, buildContext) ->
+				dispatcher.register(ClientCommands.literal(COMMAND_NAME)
 						.executes(UwufierCommand::reportStatus)
-						.then(ClientCommandManager.literal(ON_LITERAL)
+						.then(ClientCommands.literal(ON_LITERAL)
 								.executes(context -> setEnabled(context, true)))
-						.then(ClientCommandManager.literal(OFF_LITERAL)
+						.then(ClientCommands.literal(OFF_LITERAL)
 								.executes(context -> setEnabled(context, false)))));
 	}
 

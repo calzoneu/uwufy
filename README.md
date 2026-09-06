@@ -1,6 +1,6 @@
 # Uwufier
 
-A client-side Fabric mod for **Minecraft Java Edition 1.21.11** that uwu-fies every chat message you
+A client-side Fabric mod for **Minecraft Java Edition 26.2** that uwu-fies every chat message you
 send, right before it leaves your client — so everyone else sees the uwu-fied version.
 
 ```
@@ -14,10 +14,10 @@ Hello, my dear FRIEND ->  Hewwo, my deaw FWIEND
 
 | | |
 |---|---|
-| Minecraft | 1.21.11 |
-| Loader | Fabric Loader 0.19.3+ |
-| API | Fabric API 0.141.x for 1.21.11 |
-| Java | 21 |
+| Minecraft | 26.2 |
+| Loader | Fabric Loader 0.19.5+ |
+| API | Fabric API 0.159.x for 26.2 |
+| Java | 25 |
 | Side | Client only (safe to use on any server) |
 
 ## Building
@@ -28,8 +28,12 @@ From the project root:
 ./gradlew build
 ```
 
-On Windows use `gradlew.bat build`. The first run downloads Gradle 9.5.1, Fabric Loom and the
-Minecraft dependencies, so it takes a few minutes and needs an internet connection.
+On Windows use `gradlew.bat build`. Building needs a JDK 25 or newer on `JAVA_HOME`. The first run
+downloads Gradle 9.5.1, Fabric Loom and the Minecraft dependencies, so it takes a few minutes and
+needs an internet connection.
+
+Minecraft 26.2 ships unobfuscated, so the build uses plain Fabric Loom with no mappings and no
+remapping step — the jar Gradle produces is the jar you ship.
 
 The finished mod is written to:
 
@@ -41,8 +45,8 @@ Ignore `uwufier-1.0.0-sources.jar` — that one only contains the source code.
 
 ## Installing
 
-1. Install **Fabric Loader** for Minecraft 1.21.11 (https://fabricmc.net/use/installer).
-2. Download **Fabric API** for 1.21.11 and drop it into your `mods` folder.
+1. Install **Fabric Loader** for Minecraft 26.2 (https://fabricmc.net/use/installer).
+2. Download **Fabric API** for 26.2 and drop it into your `mods` folder.
 3. Copy `build/libs/uwufier-1.0.0.jar` into the same `mods` folder:
    * Windows: `%appdata%\.minecraft\mods`
    * macOS: `~/Library/Application Support/minecraft/mods`
