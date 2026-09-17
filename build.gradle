@@ -1,5 +1,5 @@
 plugins {
-	// Minecraft 26.2 ships unobfuscated, so plain Loom is used and no mappings are needed.
+	// Minecraft 26.3 ships unobfuscated, so plain Loom is used and no mappings are needed.
 	id 'net.fabricmc.fabric-loom' version "${loom_version}"
 }
 
