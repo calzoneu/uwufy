@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
 	"id": "uwufier",
-	"version": "1.0.0",
+	"version": "1.0.0+26.4",
 	"name": "Uwufier",
 	"description": "Uwu-fies every chat message you send, before it leaves your client.",
 	"authors": [
@@ -16,8 +16,8 @@
 		]
 	},
 	"depends": {
-		"fabricloader": ">=0.19.5",
-		"minecraft": "~26.3",
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
 		"java": ">=25",
 		"fabric-api": "*"
 	}
