@@ -1,0 +1,57 @@
+# Gradle, Fabric Loom and generated reports
+.gradle/
+build/
+out/
+/reports/
+/git-reports/
+/git-report.*
+
+# Minecraft development clients and servers
+/run/
+/runClient/
+/runServer/
+logs/
+crash-reports/
+*.log
+*.hprof
+hs_err_pid*
+replay_pid*
+
+# Local IDE and OS files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+/bin/
+.DS_Store
+Thumbs.db
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+!.env.template
+local.properties
+*.local.properties
+secrets/
+.secrets/
+secrets.properties
+secrets.json
+credentials.json
+credentials.properties
+.netrc
+_netrc
+.git-credentials
+
+# Private keys and signing stores
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+id_ecdsa
