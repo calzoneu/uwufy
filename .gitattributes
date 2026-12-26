@@ -1,0 +1,2 @@
+# Exclude generated Gradle reports from GitHub language statistics.
+build/reports/** linguist-generated
